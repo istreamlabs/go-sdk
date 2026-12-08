@@ -104,13 +104,11 @@ components:
       flows:
         authorizationCode:
           scopes: null
-          tokenUrl: ""
       type: oauth2
     m2m:
       flows:
         clientCredentials:
           scopes: null
-          tokenUrl: ""
       type: oauth2
 info:
   contact:
